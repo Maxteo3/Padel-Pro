@@ -1,0 +1,753 @@
+{
+  "formato": "Primero en ganar 3 juegos con punto de oro. En cada nivel, la pareja de ese nivel juega contra una pareja Avanzado: \"victorias\" son las de la pareja de ese nivel, no las del rival. Los porcentajes de devolución excluyen las dobles faltas. Los golpes se cuentan desde el último intento de saque. \"saquePorNivel\" agrupa los saques según el nivel de quien saca.",
+  "resultados": [
+    {
+      "nivel": "amateur",
+      "partidos": 12,
+      "victorias": 0,
+      "puntos": 189,
+      "puntosGanados": 42,
+      "victoriasPct": 0,
+      "segundosSimulados": 3136,
+      "doblesFaltas": 8,
+      "doblesFaltasPct": 4.2,
+      "segundosSaques": 48,
+      "devolucionesEnJuegoPct": 97.2,
+      "golpesPorPunto": 10.64,
+      "mediana": 7,
+      "p90": 23,
+      "maximo": 53,
+      "distribucion": {
+        "0-2": 39,
+        "3-5": 31,
+        "6-10": 44,
+        "11-20": 52,
+        "21+": 23
+      },
+      "chiquitas": 35,
+      "dejadas": 39,
+      "salidasDePared": 645,
+      "salidasDeParedPctGolpes": 32.1,
+      "vibora": 31,
+      "slice": 8,
+      "motivosPct": {
+        "double_bounce": 68.8,
+        "wall_before_bounce": 13.8,
+        "double_fault": 4.2,
+        "own_side_bounce": 12.2,
+        "out": 1.1
+      },
+      "erroresPct": 27,
+      "detalle": [
+        {
+          "semilla": 12007,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "nico",
+            "dario",
+            "bruno",
+            "leo"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 15
+        },
+        {
+          "semilla": 12007,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "bruno",
+            "leo",
+            "nico",
+            "dario"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 14
+        },
+        {
+          "semilla": 12038,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "dario",
+            "leo",
+            "nico",
+            "bruno"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 15
+        },
+        {
+          "semilla": 12038,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "nico",
+            "bruno",
+            "dario",
+            "leo"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 16
+        },
+        {
+          "semilla": 12069,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "enzo",
+            "nico",
+            "leo",
+            "dario"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 14
+        },
+        {
+          "semilla": 12069,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "leo",
+            "dario",
+            "enzo",
+            "nico"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 17
+        },
+        {
+          "semilla": 12100,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "gael",
+            "dario",
+            "iker",
+            "leo"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 1
+          },
+          "ganador": "A",
+          "puntos": 23
+        },
+        {
+          "semilla": 12100,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "leo",
+            "gael",
+            "dario"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 14
+        },
+        {
+          "semilla": 12131,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "sofia",
+            "tomas",
+            "dario",
+            "nico"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 15
+        },
+        {
+          "semilla": 12131,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "dario",
+            "nico",
+            "sofia",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        },
+        {
+          "semilla": 12162,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "martin",
+            "tomas",
+            "iker",
+            "sofia"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 16
+        },
+        {
+          "semilla": 12162,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "sofia",
+            "martin",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        }
+      ]
+    },
+    {
+      "nivel": "advanced",
+      "partidos": 12,
+      "victorias": 7,
+      "puntos": 272,
+      "puntosGanados": 143,
+      "victoriasPct": 58.3,
+      "segundosSimulados": 7552,
+      "doblesFaltas": 4,
+      "doblesFaltasPct": 1.5,
+      "segundosSaques": 59,
+      "devolucionesEnJuegoPct": 97.4,
+      "golpesPorPunto": 17.64,
+      "mediana": 13,
+      "p90": 39,
+      "maximo": 92,
+      "distribucion": {
+        "0-2": 42,
+        "3-5": 31,
+        "6-10": 48,
+        "11-20": 54,
+        "21+": 97
+      },
+      "chiquitas": 152,
+      "dejadas": 35,
+      "salidasDePared": 1652,
+      "salidasDeParedPctGolpes": 34.4,
+      "vibora": 18,
+      "slice": 3,
+      "motivosPct": {
+        "double_bounce": 62.1,
+        "own_side_bounce": 14,
+        "wall_before_bounce": 22.1,
+        "out": 0.4,
+        "double_fault": 1.5
+      },
+      "erroresPct": 36.4,
+      "detalle": [
+        {
+          "semilla": 12007,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "nico",
+            "dario",
+            "bruno",
+            "leo"
+          ],
+          "juegos": {
+            "A": 2,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 28
+        },
+        {
+          "semilla": 12007,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "bruno",
+            "leo",
+            "nico",
+            "dario"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 19
+        },
+        {
+          "semilla": 12038,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "dario",
+            "leo",
+            "nico",
+            "bruno"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 1
+          },
+          "ganador": "A",
+          "puntos": 22
+        },
+        {
+          "semilla": 12038,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "nico",
+            "bruno",
+            "dario",
+            "leo"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 18
+        },
+        {
+          "semilla": 12069,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "enzo",
+            "nico",
+            "leo",
+            "dario"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 1
+          },
+          "ganador": "A",
+          "puntos": 26
+        },
+        {
+          "semilla": 12069,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "leo",
+            "dario",
+            "enzo",
+            "nico"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 2
+          },
+          "ganador": "A",
+          "puntos": 29
+        },
+        {
+          "semilla": 12100,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "gael",
+            "dario",
+            "iker",
+            "leo"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 2
+          },
+          "ganador": "A",
+          "puntos": 30
+        },
+        {
+          "semilla": 12100,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "leo",
+            "gael",
+            "dario"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 19
+        },
+        {
+          "semilla": 12131,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "sofia",
+            "tomas",
+            "dario",
+            "nico"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        },
+        {
+          "semilla": 12131,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "dario",
+            "nico",
+            "sofia",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 17
+        },
+        {
+          "semilla": 12162,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "martin",
+            "tomas",
+            "iker",
+            "sofia"
+          ],
+          "juegos": {
+            "A": 1,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 21
+        },
+        {
+          "semilla": 12162,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "sofia",
+            "martin",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 2
+          },
+          "ganador": "A",
+          "puntos": 28
+        }
+      ]
+    },
+    {
+      "nivel": "elite",
+      "partidos": 12,
+      "victorias": 11,
+      "puntos": 202,
+      "puntosGanados": 147,
+      "victoriasPct": 91.7,
+      "segundosSimulados": 4900,
+      "doblesFaltas": 0,
+      "doblesFaltasPct": 0,
+      "segundosSaques": 43,
+      "devolucionesEnJuegoPct": 97.5,
+      "golpesPorPunto": 15.24,
+      "mediana": 11,
+      "p90": 34,
+      "maximo": 112,
+      "distribucion": {
+        "0-2": 34,
+        "3-5": 24,
+        "6-10": 38,
+        "11-20": 51,
+        "21+": 55
+      },
+      "chiquitas": 79,
+      "dejadas": 25,
+      "salidasDePared": 1022,
+      "salidasDeParedPctGolpes": 33.2,
+      "vibora": 11,
+      "slice": 6,
+      "motivosPct": {
+        "double_bounce": 68.3,
+        "own_side_bounce": 12.4,
+        "wall_before_bounce": 16.8,
+        "out": 2.5
+      },
+      "erroresPct": 31.7,
+      "detalle": [
+        {
+          "semilla": 12007,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "nico",
+            "dario",
+            "bruno",
+            "leo"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 16
+        },
+        {
+          "semilla": 12007,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "bruno",
+            "leo",
+            "nico",
+            "dario"
+          ],
+          "juegos": {
+            "A": 2,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 27
+        },
+        {
+          "semilla": 12038,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "dario",
+            "leo",
+            "nico",
+            "bruno"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        },
+        {
+          "semilla": 12038,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "nico",
+            "bruno",
+            "dario",
+            "leo"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 1
+          },
+          "ganador": "A",
+          "puntos": 20
+        },
+        {
+          "semilla": 12069,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "enzo",
+            "nico",
+            "leo",
+            "dario"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        },
+        {
+          "semilla": 12069,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "leo",
+            "dario",
+            "enzo",
+            "nico"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 16
+        },
+        {
+          "semilla": 12100,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "gael",
+            "dario",
+            "iker",
+            "leo"
+          ],
+          "juegos": {
+            "A": 1,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 21
+        },
+        {
+          "semilla": 12100,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "leo",
+            "gael",
+            "dario"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 15
+        },
+        {
+          "semilla": 12131,
+          "equipo": "B",
+          "saca": "A",
+          "alineacion": [
+            "sofia",
+            "tomas",
+            "dario",
+            "nico"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 15
+        },
+        {
+          "semilla": 12131,
+          "equipo": "A",
+          "saca": "A",
+          "alineacion": [
+            "dario",
+            "nico",
+            "sofia",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 13
+        },
+        {
+          "semilla": 12162,
+          "equipo": "B",
+          "saca": "B",
+          "alineacion": [
+            "martin",
+            "tomas",
+            "iker",
+            "sofia"
+          ],
+          "juegos": {
+            "A": 0,
+            "B": 3
+          },
+          "ganador": "B",
+          "puntos": 14
+        },
+        {
+          "semilla": 12162,
+          "equipo": "A",
+          "saca": "B",
+          "alineacion": [
+            "iker",
+            "sofia",
+            "martin",
+            "tomas"
+          ],
+          "juegos": {
+            "A": 3,
+            "B": 0
+          },
+          "ganador": "A",
+          "puntos": 15
+        }
+      ]
+    }
+  ],
+  "saquePorNivel": {
+    "advanced": {
+      "puntosSacados": 467,
+      "segundoSaquePct": 23.3,
+      "doblesFaltasPct": 1.7
+    },
+    "amateur": {
+      "puntosSacados": 89,
+      "segundoSaquePct": 24.7,
+      "doblesFaltasPct": 4.5
+    },
+    "elite": {
+      "puntosSacados": 107,
+      "segundoSaquePct": 17.8,
+      "doblesFaltasPct": 0
+    }
+  }
+}

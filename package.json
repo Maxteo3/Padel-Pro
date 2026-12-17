@@ -1,0 +1,35 @@
+{
+  "name": "padel-pro",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "medir-ia": "node --import tsx scripts/medir-ia.ts",
+    "medir-partidos": "node --import tsx scripts/medir-partidos.ts",
+    "portable": "npm run build && node scripts/portable.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.122.0",
+    "@react-three/fiber": "8.17.10",
+    "peerjs": "^1.5.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.164.1",
+    "zustand": "4.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.164.1",
+    "@vitejs/plugin-react": "6.3.1",
+    "tsx": "4.23.16",
+    "typescript": "5.6.3",
+    "vite": "8.4.4",
+    "vitest": "4.1.12"
+  }
+}
